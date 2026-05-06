@@ -1,0 +1,7 @@
+*.wav
+*.mp3
+*_log.txt
+*_err.txt
+__pycache__/
+*.pyc
+.env
